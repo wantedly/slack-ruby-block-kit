@@ -20,8 +20,8 @@ jobs:
         experimental: [ false ]
     name: Ruby ${{ matrix.ruby }}
     steps:
-      - uses: actions/checkout@v2
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@v2.8.0
+      - uses: ruby/setup-ruby@v1.346.0
         with:
           ruby-version: ${{ matrix.ruby }}
       - run: curl https://deepsource.io/cli | sh
